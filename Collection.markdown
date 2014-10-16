@@ -42,7 +42,7 @@ The size of an object is important - e.g. Is a motorbike, car or Truck behind me
 
 ## Distance OR Speed
 The distance (and postion) of an object over time is similar to the (reltaive) speed of it. 
-![Cylindrical clock](distance.png)
+![distance](distance.png)
 
 Both informations are very important: How far is the object from me? How fast is it moving towards/away from me?
 
