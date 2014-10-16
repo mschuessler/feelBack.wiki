@@ -17,3 +17,37 @@
 * 8 vibrating motors thats strap to the ankle: [North Paw](http://www.thinkgeek.com/product/f358/)
 * [feelSpace](http://feelspace.cogsci.uni-osnabrueck.de) @TODO: Exapnd more on this
 * TSAS: Tactile Situation Awareness System ([Video](https://www.youtube.com/watch?v=5MCtv5WDU5U))@TODO: FInd publications
+
+# Possible Input Channels
+
+## Visual
+
+## Auditory
+
+## Haptic
+@todo: Pain, Vibration, Temperature, size ...
+
+## ..@TODO: discuss all chanells
+
+# Dimensions and Resolution
+
+These Dimensions are relvant:
+## Horizontal Plane
+![Bike with clock around it](horizontal.png)
+
+## Vertical Plane OR Size
+Adding the Vertical Plane makes the size of an object an obsolute dimension. However the vertical plane increases the complexity a lot adding little benefit, as the information of the hight of an object is of little concern when navigating on the ground or at sea (diffrent in aviation - see TSAS)
+![Cylindrical clock](vertical.png)
+The size of an object is important - e.g. Is a motorbike, car or Truck behind me. However the size of an object can be communicated in many ways - see possible Input - e.g. large objects are hot - small ones cold.
+
+## Distance OR Speed
+The distance (and postion) of an object over time is similar to the (reltaive) speed of it. 
+![Cylindrical clock](distance.png)
+
+Both informations are very important: How far is the object from me? How fast is it moving towards/away from me?
+
+It remains an openquestion which input channel is suitable to transmit this information.
+# Research Question
+
+# Open Questions
+* Do People with normal eyesight "see" the picture on the back (is it processes in the visual cortex?) or is the haptic input registered as a new sense?
