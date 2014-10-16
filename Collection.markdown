@@ -3,9 +3,13 @@
 * Haptics
 * Wearables
 * Augmented senses
-* Neuroplasticity
+* Neuroplasticity (The brain can redeploy neurons by forming new synapses, remapping itself) - see Paul Bach-y-Rita
+* [Sensory substitution @TODO: expand](http://en.wikipedia.org/wiki/Sensory_substitution) and [watch](https://www.youtube.com/playlist?list=PLZg7vx6J9i0I1pJIuwELaGTSGiqWgGb0f)
 
 # Communities and People
+* Paul Bach-y-Rita [@TODO: Exapnd on him](https://www.google.de/search?client=safari&rls=en&q=Paul+Bach-y-Rita&ie=UTF-8&oe=UTF-8&gfe_rd=cr&ei=Ji9AVKjlMsyX-Aa5uIGgAw#rls=en&q=Paul+Bach-y-Rita)
+	* [Projects mentioned in Video](https://www.youtube.com/watch?v=7s1VAVcM8s8)
+* [Mitchell E. Tyler](https://tcnl.bme.wisc.edu/laboratory/team/mitchell-tyler) extended Bach-y-Rita work to tongue displays ([Brainport](https://www.youtube.com/watch?v=xNkw28fz9u0))
 * Cyborg Foundation Barcelona
 	* Neil Harbisson
 	* Moon Ribas 
@@ -14,8 +18,10 @@
 
 # Similar Projects:
 * Two vibrating earings: [360º SENSORY EXTENSION](http://eyeborg.wix.com/cyborg#!projects/component_71401)
-* 8 vibrating motors thats strap to the ankle: [North Paw](http://www.thinkgeek.com/product/f358/)
+* 
 * [feelSpace](http://feelspace.cogsci.uni-osnabrueck.de) @TODO: Exapnd more on this
+	* Vibrators used [310-113 coin vibrating motors](http://www.precisionmicrodrives.com/tech-blog/2012/04/03/310-113-vibration-motors-used-in-feelspace-research-project)  
+	* Productized Version as Anklet with 8 vibrating motors: [North Paw](http://www.thinkgeek.com/product/f358/) also [here](http://sensebridge.net/projects/northpaw/)
 * TSAS: Tactile Situation Awareness System ([Video](https://www.youtube.com/watch?v=5MCtv5WDU5U))@TODO: FInd publications
 
 # Related Work
