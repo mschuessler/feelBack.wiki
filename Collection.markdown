@@ -18,6 +18,9 @@
 * [feelSpace](http://feelspace.cogsci.uni-osnabrueck.de) @TODO: Exapnd more on this
 * TSAS: Tactile Situation Awareness System ([Video](https://www.youtube.com/watch?v=5MCtv5WDU5U))@TODO: FInd publications
 
+# Related Work
+* [Beyond sensory substitution - learnign the sixth sense](http://scholar.google.de/scholar?q=Beyond+sensory+substitution+-+learning+the+sixth+sense.&hl=de&as_sdt=0&as_vis=1&lookup=0&oi=scholart&sa=X&ei=hOk_VPHAIMrraKDTgpAN&ved=0CCAQgQMwAA) 
+
 # Possible Input Channels
 
 ## Visual
