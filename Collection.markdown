@@ -2,7 +2,7 @@
 * Transhumanism, Cyborgs, Biohacking
 * Haptics
 * Wearables
-* Augmented senses
+* [Non-Visual Augmented Reality](http://cyborganthropology.com/Non-Visual_Augmented_Reality)
 * Neuroplasticity (The brain can redeploy neurons by forming new synapses, remapping itself) - see Paul Bach-y-Rita
 * [Sensory substitution @TODO: expand](http://en.wikipedia.org/wiki/Sensory_substitution) and [watch](https://www.youtube.com/playlist?list=PLZg7vx6J9i0I1pJIuwELaGTSGiqWgGb0f)
 
@@ -15,13 +15,17 @@
 	* Moon Ribas 
 * [Grindhouse Wetware](http://www.grindhousewetware.com) (Pittsburg Cyborg Group)
 * Dr. Angus Rupert (Military)
+* Wearable Senses at TU Eidhoven
+	* Prothesis giving feedback with vibrating motors: [Sensible Sense](http://www.jeroenblom.com/?project=sensible-sense) 
 
 # Similar Projects:
 * Two vibrating earings: [360º SENSORY EXTENSION](http://eyeborg.wix.com/cyborg#!projects/component_71401)
 * 
 * [feelSpace](http://feelspace.cogsci.uni-osnabrueck.de) @TODO: Exapnd more on this
 	* Vibrators used [310-113 coin vibrating motors](http://www.precisionmicrodrives.com/tech-blog/2012/04/03/310-113-vibration-motors-used-in-feelspace-research-project)  
-	* Productized Version as Anklet with 8 vibrating motors: [North Paw](http://www.thinkgeek.com/product/f358/) also [here](http://sensebridge.net/projects/northpaw/)
+	* Spinoffs inspired by [Wired Article](http://archive.wired.com/wired/archive/15.04/esp.html)
+		* Anklet with 8 vibrating motors: [North Paw](http://www.thinkgeek.com/product/f358/) also [available here](http://sensebridge.net/projects/northpaw/) - developement was [documented](https://www.noisebridge.net/wiki/Compass_Vibro_Anklet)
+		* Eric Gradman's [Haptic Compass](http://www.gradman.com/hapticcompass)
 * TSAS: Tactile Situation Awareness System ([Video](https://www.youtube.com/watch?v=5MCtv5WDU5U))@TODO: FInd publications
 
 # Related Work
@@ -56,7 +60,20 @@ The distance (and postion) of an object over time is similar to the (reltaive) s
 Both informations are very important: How far is the object from me? How fast is it moving towards/away from me?
 
 It remains an openquestion which input channel is suitable to transmit this information.
-# Research Question
 
-# Open Questions
+# Motivation
+* Extend senses of people without impairment to enable them to percieve potential Dangers or guide them
+	* Objects approching from behind while driving (esp. a Motorbike)
+	* relative Possition towards other reference points and their distance!
+	* Radioaktivity
+	* directional guidance (navigation)
+* Real World example: driving a motorbike while other road users are approaching from behind
+	* Humans are not capable of paying attention to potential dangers from the front and back simulatneously - division of attention neccessary
+	* Insteqd of overloading the eye use the tactile perception to feed information in the visual cortex
+	
+# Questions
+* What granularity of tactile stimuly can user distingusih @TODO: Extendsive research
+* Gudelines to map information to tactile stimui
+* Show that there is a benefit in sensory substitution for none-impaired users
 * Do People with normal eyesight "see" the picture on the back (is it processes in the visual cortex?) or is the haptic input registered as a new sense?
+* Does the new 'sense' prove to be mentally challenging
