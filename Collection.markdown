@@ -1,14 +1,19 @@
-# Areas / Buzzwords
+# Areas / Keywords
+* Mediated reality systems: 
+	* ability to add to, subtract information from, or otherwise manipulate one's perception of reality through the use of a wearable computer or hand-held device
+* [Non-Visual Augmented Reality](http://cyborganthropology.com/Non-Visual_Augmented_Reality): 
+	* anything that adds to the user's environment without requesting attention from the user's vision
+	* Neuroplasticity
+		* ?? The brain can redeploy neurons by forming new synapses, remapping itself) - see Paul Bach-y-Rita
+* [Sensory substitution @TODO: expand](http://en.wikipedia.org/wiki/Sensory_substitution) and [watch](https://www.youtube.com/playlist?list=PLZg7vx6J9i0I1pJIuwELaGTSGiqWgGb0f)
 * Transhumanism, Cyborgs, Biohacking
 * Haptics
 * Wearables
-* [Non-Visual Augmented Reality](http://cyborganthropology.com/Non-Visual_Augmented_Reality)
-* Neuroplasticity (The brain can redeploy neurons by forming new synapses, remapping itself) - see Paul Bach-y-Rita
-* [Sensory substitution @TODO: expand](http://en.wikipedia.org/wiki/Sensory_substitution) and [watch](https://www.youtube.com/playlist?list=PLZg7vx6J9i0I1pJIuwELaGTSGiqWgGb0f)
 * Electronic Travel Aids
 
+
 # Communities and People
-* Paul Bach-y-Rita [@TODO: Exapnd on him](https://www.google.de/search?client=safari&rls=en&q=Paul+Bach-y-Rita&ie=UTF-8&oe=UTF-8&gfe_rd=cr&ei=Ji9AVKjlMsyX-Aa5uIGgAw#rls=en&q=Paul+Bach-y-Rita)
+* Paul Bach-y-Rita at Smith Kettlewell Institute
 	* [Projects mentioned in Video](https://www.youtube.com/watch?v=7s1VAVcM8s8)
 * [Mitchell E. Tyler](https://tcnl.bme.wisc.edu/laboratory/team/mitchell-tyler) extended Bach-y-Rita work to tongue displays ([Brainport](https://www.youtube.com/watch?v=xNkw28fz9u0))
 * Cyborg Foundation Barcelona
@@ -20,6 +25,7 @@
 	* Prothesis giving feedback with vibrating motors: [Sensible Sense](http://www.jeroenblom.com/?project=sensible-sense) 
 
 # Similar Projects:
+* TVSS: @TODO
 * Two vibrating earings: [360º SENSORY EXTENSION](http://eyeborg.wix.com/cyborg#!projects/component_71401)
 * vibrators in a belt:[feelSpace](http://feelspace.cogsci.uni-osnabrueck.de)
 	* Vibrators used [310-113 coin vibrating motors](http://www.precisionmicrodrives.com/tech-blog/2012/04/03/310-113-vibration-motors-used-in-feelspace-research-project)  
@@ -36,6 +42,7 @@
 * [Beyond sensory substitution - learnign the sixth sense](http://scholar.google.de/scholar?q=Beyond+sensory+substitution+-+learning+the+sixth+sense.&hl=de&as_sdt=0&as_vis=1&lookup=0&oi=scholart&sa=X&ei=hOk_VPHAIMrraKDTgpAN&ved=0CCAQgQMwAA) 
 * Augmenting spatial awareness with haptic radar (see related Work folder)
 *  [Patent](http://www.google.com/patents/US8253589)
+*  @TODO add those from kindle
 
 # Possible Input Channels
 
