@@ -10,6 +10,7 @@
 * Haptics
 * Wearables
 * Electronic Travel Aids
+* Multimodal Input
 
 
 # Communities and People
@@ -73,7 +74,23 @@ The distance (and postion) of an object over time is similar to the (reltaive) s
 Both informations are very important: How far is the object from me? How fast is it moving towards/away from me?
 
 It remains an openquestion which input channel is suitable to transmit this information.
+# Abstracts
+## Combining (redundant/complimentary) auditory augmentation and haptic substitution for extended spatical awarenes
+* multimodal stimuli to provide information of surroundings
+	* Augment auditory perception
+		* many combineable possible design decisions (see also here for [human auditory position estimation](http://perception.inrialpes.fr/~Horaud/POP/TutorialsNOV06/ADP_lu_cooke.pdf)
+			* spatial position to communicate angle or even postion
+			* pitch to communicate distance -> very natural as humans use this effect to percieve distance because in a free-field, intensity falls off by 6 dB for each doubling of distance
+			* ... see link above for more
+	* Haptic sensory extention
+		* position along the horizon
+		* duration, itensity, frequency or pattern for other dimensions like size and distance
 
+## (New haptic stimuli)
+
+
+
+ 
 # Motivation
 * Extend senses of people without impairment to enable them to percieve potential Dangers or guide them
 	* Objects approching from behind while driving (esp. a Motorbike)
