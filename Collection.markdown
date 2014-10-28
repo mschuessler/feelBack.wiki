@@ -11,7 +11,7 @@
 * Wearables
 * Electronic Travel Aids
 * ... Multimodal Input ...
-* Situational Awareness
+* [Situational Awareness](http://en.wikipedia.org/wiki/Situation_awareness): __involves__ being aware of what is happening in the vicinity, in order to understand how information, events, and one's own actions will impact goals and objectives, both immediately and in the near future
 
 
 # Communities and People
@@ -49,15 +49,18 @@
 # Possible Input Channels: The human senses
 Source: [Wiki](http://en.wikipedia.org/wiki/Sense)
 ## Traditional 5 Sense
+
 ### Visual
 * Photoreceptor for visible light (- arguably two seperate senses:)
 	* rods: light (brightness) detection
 	* cones: color detection
 * Steropsis (depth perception) -> cognitive ability (not a sense, though still relevant)
 * Processign hapens in the visual Cortex !! (sense≠interpretation) 
+
 ### Auditory
 * Translation of the vibration (in a medium) to electrical never pulses
 * percievable frequencies varie among individuals (esp. among age)
+
 ### Gustatory
 * sweet
 * bitter
@@ -92,9 +95,11 @@ Haptic stimulation yields diverse sensations such as pressure, softness and hard
 
 ### Even more ...
 There are even internal senses and the perception of time
+
 # Dimensions and Resolution
 
 These Dimensions are relvant:
+
 ## Horizontal Plane
 ![Bike with clock around it](horizontal.png)
 
@@ -110,7 +115,9 @@ The distance (and postion) of an object over time is similar to the (reltaive) s
 Both informations are very important: How far is the object from me? How fast is it moving towards/away from me?
 
 It remains an openquestion which input channel is suitable to transmit this information.
+
 # Abstracts
+
 ## Combining (redundant/complimentary) auditory augmentation and haptic substitution for extended spatical awarenes
 * multimodal stimuli to provide information of surroundings
 	* Augment auditory perception
