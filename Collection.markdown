@@ -1,3 +1,4 @@
+This page will be split into sperate pages once the fcus of the project is clear
 # Areas / Keywords
 * Mediated reality systems: 
 	* ability to add to, subtract information from, or otherwise manipulate one's perception of reality through the use of a wearable computer or hand-held device
