@@ -81,10 +81,12 @@ Haptic stimulation yields diverse sensations such as pressure, softness and hard
 #### Cutaneous System (Skin)
 - The outer layer of the skin is the Epidermis, it consists of dead skin cells
 - The inner layer, the Dermis has mechanoreceptors which are either Slowly Adapting (SA) or Rapidly Adapting (RA)
-	* SA1 *"Merkel receptors"*
+	* SA1 ***"Merkel receptors"***
 		* perception of form and roughness on the skin
 	 	* Fire when stimulus present
 		* High Frequencz sensitivty (0.3 - 3 Hz)
+		* The density of Merkel receptors and therefore the tactile acuity varies among body regions
+		![accuaty from MM VL](http://mschuessler.de/images/tactile_acuity.png)
 	* SA2 *"Ruffini"*
 		* respond to skin stretch (not been closely linked to either proprioceptive or mechanoreceptive roles in perception)
 		* Frequencz sensitivty: 15 - 400 Hz
@@ -94,7 +96,8 @@ Haptic stimulation yields diverse sensations such as pressure, softness and hard
 	* RA2 *"Pacinian"
 		* perception of vibration
 		* Frequencz sensitivty: 10 - 500 Hz
-	
+
+##
 
 
 
@@ -121,6 +124,8 @@ Haptic stimulation yields diverse sensations such as pressure, softness and hard
 ### Even more ...
 There are even internal senses and the perception of time
 
+# Possible Stimulators
+
 # Dimensions and Resolution
 
 These Dimensions are relvant:
@@ -130,11 +135,14 @@ These Dimensions are relvant:
 
 ## Vertical Plane OR Size
 Adding the Vertical Plane makes the size of an object an obsolute dimension. However the vertical plane increases the complexity a lot adding little benefit, as the information of the hight of an object is of little concern when navigating on the ground or at sea (diffrent in aviation - see TSAS)
+
 ![Cylindrical clock](http://mschuessler.de/images/vertical.png)
+
 The size of an object is important - e.g. Is a motorbike, car or Truck behind me. However the size of an object can be communicated in many ways - see possible Input - e.g. large objects are hot - small ones cold.
 
 ## Distance OR Speed
 The distance (and postion) of an object over time is similar to the (reltaive) speed of it. 
+
 ![distance](http://mschuessler.de/images/distance.png)
 
 Both informations are very important: How far is the object from me? How fast is it moving towards/away from me?
