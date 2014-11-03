@@ -72,10 +72,34 @@ Source: [Wiki](http://en.wikipedia.org/wiki/Sense)
 
 Haptic stimulation yields diverse sensations such as pressure, softness and hardness, vibration, and roughness of surface (Katz, 1989).
 @todo: Pain, Vibration, Temperature, size ...
+* _Cutaneous Sense_: Perception of touch and pain from stimulation of the skin
+* Kinesthesia: Ability to sense movement of body and limbs
+* Proprioception: Ability to sense position of the body and limbs
+
+
+#### Cutaneous System (Skin)
+- The outer layer of the skin is the Epidermis, it consists of dead skin cells
+- The inner layer, the Dermis has mechanoreceptors which are either Slowly Adapting (SA) or Rapidly Adapting (RA)
+	* SA1 *"Merkel receptors"*
+		* perception of form and roughness on the skin
+	 	* Fire when stimulus present
+		* High Frequencz sensitivty (0.3 - 3 Hz)
+	* SA2 *"Ruffini"*
+		* respond to skin stretch (not been closely linked to either proprioceptive or mechanoreceptive roles in perception)
+		* Frequencz sensitivty: 15 - 400 Hz
+	* RA1 *"Meisner"*: 
+		* perception of flutter and slip on the skin (hand grip control)
+		* Frequencz sensitivty: 3 - 40 Hz
+	* RA2 *"Pacinian"
+		* perception of vibration
+		* Frequencz sensitivty: 10 - 500 Hz
+	
+
+
 
 ### Olfactory
 (Smell)
-* Hundred of receptors (there are alos pheromones...)
+* Hundred of receptors (there are also pheromones...)
 
 ## Additional Senses
 
@@ -101,16 +125,16 @@ There are even internal senses and the perception of time
 These Dimensions are relvant:
 
 ## Horizontal Plane
-![Bike with clock around it](horizontal.png)
+![Bike with clock around it](http://mschuessler.de/images/horizontal.png)
 
 ## Vertical Plane OR Size
 Adding the Vertical Plane makes the size of an object an obsolute dimension. However the vertical plane increases the complexity a lot adding little benefit, as the information of the hight of an object is of little concern when navigating on the ground or at sea (diffrent in aviation - see TSAS)
-![Cylindrical clock](vertical.png)
+![Cylindrical clock](http://mschuessler.de/images/vertical.png)
 The size of an object is important - e.g. Is a motorbike, car or Truck behind me. However the size of an object can be communicated in many ways - see possible Input - e.g. large objects are hot - small ones cold.
 
 ## Distance OR Speed
 The distance (and postion) of an object over time is similar to the (reltaive) speed of it. 
-![distance](distance.png)
+![distance](http://mschuessler.de/images/distance.png)
 
 Both informations are very important: How far is the object from me? How fast is it moving towards/away from me?
 
