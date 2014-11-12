@@ -42,10 +42,10 @@ This page will be split into sperate pages once the fcus of the project is clear
 * 8(?) Cameras and a Computer in Backpack detect pedestrians and send there direction to a Haptic Belt with 12 vibros: Haptic Belt with Pedestrian Detection[Haptic Belt with Pedestrian Detection]()
 
 # Related Work
+*[__Link bibtex file and all pdfs with anotations__](https://owncloud.tu-berlin.de/public.php?service=files&t=65e89e62ab916d5d15f88ccde3f66e81) - password: vietnam - preferably open with JabRef
 * [Beyond sensory substitution - learnign the sixth sense](http://scholar.google.de/scholar?q=Beyond+sensory+substitution+-+learning+the+sixth+sense.&hl=de&as_sdt=0&as_vis=1&lookup=0&oi=scholart&sa=X&ei=hOk_VPHAIMrraKDTgpAN&ved=0CCAQgQMwAA) 
 * Augmenting spatial awareness with haptic radar (see related Work folder)
 *  [Patent](http://www.google.com/patents/US8253589)
-*  @TODO add those from kindle
 
 # Possible Input Channels: The human senses
 Source: [Wiki](http://en.wikipedia.org/wiki/Sense)
@@ -97,8 +97,6 @@ Haptic stimulation yields diverse sensations such as pressure, softness and hard
 		* perception of vibration
 		* Frequencz sensitivty: 10 - 500 Hz
 
-##
-
 
 
 ### Olfactory
@@ -125,6 +123,9 @@ Haptic stimulation yields diverse sensations such as pressure, softness and hard
 There are even internal senses and the perception of time
 
 # Possible Stimulators
+
+## Piezoceramics
+![piezo](http://upload.wikimedia.org/wikipedia/commons/c/c4/SchemaPiezo.gif)
 
 # Dimensions and Resolution
 
