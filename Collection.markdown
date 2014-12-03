@@ -37,6 +37,7 @@ This page will be split into sperate pages once the fcus of the project is clear
 		* Eric Gradman's [Haptic Compass](http://www.gradman.com/hapticcompass)
 * optical hair modules [The haptic radar](http://www.k2.t.u-tokyo.ac.jp/perception/HapticRadar/index-e.html)
 * TSAS: Tactile Situation Awareness System ([Video](https://www.youtube.com/watch?v=5MCtv5WDU5U))@TODO: FInd publications
+* DIY: [Spider Sense](https://www.youtube.com/watch?v=IJHEQuAYw6A)
 * Kinect obstacle detection with Kinect, Beagle Board and 3-6 vibros [Kinecthesia](http://www.kinecthesia.com/2011/04/kinect-o-vision-2000.html?view=timeslide)
 	* Cheap Indian copy: [viSparsh](http://www.visparsh.blogspot.de)
 * 8(?) Cameras and a Computer in Backpack detect pedestrians and send there direction to a Haptic Belt with 12 vibros: Haptic Belt with Pedestrian Detection[Haptic Belt with Pedestrian Detection]()
