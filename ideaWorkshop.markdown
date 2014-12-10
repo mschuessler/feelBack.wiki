@@ -1,2 +1,0 @@
-# Ideenworkshop Haptics
-## Zielsetzung:
